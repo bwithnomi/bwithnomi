@@ -21,7 +21,6 @@ and the databases and AWS infrastructure behind them.
 - 💼 **Associate Team Lead – Full-Stack at Unduit**, leading a team of 6 engineers on an IT asset management platform built with Vue.js, Laravel and Node.js
 - ✅ Introduced automated testing that raised test coverage **from 10% to 90%**
 - 🧑‍💻 **7 years** shipping production web apps in healthcare, e-commerce, legal-tech, HR and Web3
-- ☁️ **AWS Certified Developer – Associate**
 - 🌍 Based in Lahore, Pakistan · happy to collaborate remotely
 
 ### 🛠️ Tech stack
